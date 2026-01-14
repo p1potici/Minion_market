@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Minion Market | Account</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="nav-logo">Minion Market</div>
+  <nav class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="basket.html">Basket</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <div id="navAuthArea"></div>
+</header>
+
+<main class="auth-page">
+
+  <div class="auth-card">
+
+    <div class="auth-tabs">
+      <button id="tabLogin" class="active">Sign In</button>
+      <button id="tabSignup">Sign Up</button>
+    </div>
+
+    <div id="message" class="auth-message"></div>
+
+    <form id="loginForm" onsubmit="event.preventDefault(); handleLogin();">
+      <h2>Welcome back</h2>
+
+      <input id="li_email" type="email" placeholder="Email" />
+      <input id="li_password" type="password" placeholder="Password" />
+
+      <button type="submit" class="btn-primary full">Sign In</button>
+    </form>
+
+    <form id="signupForm" class="hidden" onsubmit="event.preventDefault(); handleSignup();">
+      <h2>Create account</h2>
+
+      <input id="su_name" type="text" placeholder="Name" />
+      <input id="su_email" type="email" placeholder="Email" />
+      <input id="su_password" type="password" placeholder="Password" />
+
+      <button type="submit" class="btn-primary full">Sign Up</button>
+    </form>
+
+  </div>
+
+</main>
+
+<script src="js/auth-ui.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
